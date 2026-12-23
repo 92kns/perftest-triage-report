@@ -61,7 +61,7 @@ table.rates tr:hover { background: #fafafa; }
 </head><body>
 
 <p style="font-size: 0.9em; color: #666; user-select: none;">
-  Last updated: 2026-12-22 16:31 UTC |
+  Last updated: 2026-12-23 16:22 UTC |
 <a href="https://github.com/92kns/perftest-triage-report/issues" target="_blank" style="font-size: 0.9em;">
   🐞 File an issue on GitHub
 </a>
@@ -77,44 +77,6 @@ table.rates tr:hover { background: #fafafa; }
 <div class="tabpanel" id="tab-triage" role="tabpanel">
 <h2>🟧 Intermittent Failures</h2>
 
-<div class="component-group">
-  <h3>Performance</h3>
-  <ul class="buglist">
-  
-  <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2100529" target="_blank">Bug 2100529 - Intermittent results.MissingResultsError: Browsertime skipped 25/25 cycles missing a measurement; at most 1 may be skipped, and not all of them</a>
-    <ul class="details">
-      <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2100529" target="_blank">Orange Factor Graph 📈</a></li>
-      <li><b>7d window:</b> <b>99</b> failures (1.0% rate) ↓ -3</li>
-      
-        <li>Platforms (7d):
-          <ul class="subdetails"><li>linux2404: 33</li><li>macosx1500: 33</li><li>windows11: 33</li></ul>
-        </li>
-      
-      
-        <li>Repository Breakdown (7d):
-          <ul class="subdetails"><li>mozilla-central: 99</li></ul>
-        </li>
-      
-      <li><b>2d window:</b> <b>27</b> failures (1.3% rate)</li>
-      
-        <li>Platforms (2d):
-          <ul class="subdetails"><li>linux2404: 9</li><li>macosx1500: 9</li><li>windows11: 9</li></ul>
-        </li>
-      
-      
-        <li>Repository Breakdown (2d):
-          <ul class="subdetails"><li>mozilla-central: 27</li></ul>
-        </li>
-      
-      <li>Opened: 20 days ago</li>
-      <li><b>Assigned To</b>: aglavic@mozilla.com</li>
-      
-    </ul>
-  </li>
-  
-  </ul>
-</div>
-
 
 
   <div class="section">
@@ -127,7 +89,7 @@ table.rates tr:hover { background: #fafafa; }
         <li>
           <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2106755" target="_blank">Bug 2106755 - Perma [tier 2] Android shipp mozperftest.test.shellscript.ScriptFailedError: homeview-startup failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run</a>
           <ul class="details">
-            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2106755" target="_blank">Orange Factor Graph 📈</a></li>
+            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2106755" target="_blank">Orange Factor Graph 📈</a></li>
             <li><b>7d window:</b> <b>2</b> failures</li>
             
               <li>Platforms (7d):
@@ -142,7 +104,7 @@ table.rates tr:hover { background: #fafafa; }
             
             
             
-            <li>Opened: 5 days ago</li>
+            <li>Opened: 6 days ago</li>
             
             <li><b>NEEDINFO</b>: aerickson@mozilla.com</li>
           </ul>
@@ -156,26 +118,34 @@ table.rates tr:hover { background: #fafafa; }
       <ul class="buglist">
         
         <li>
-          <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2088310" target="_blank">Bug 2088310 - Perma custom car [taskcluster:error] Uploading error artifact public/build from file public/build with message &#34;Could not read directory &#39;/opt/worker/tasks/task</a>
+          <a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2100529" target="_blank">Bug 2100529 - Perma Btime results.MissingResultsError: Browsertime skipped 25/25 cycles missing a measurement; at most 1 may be skipped, and not all of them</a>
           <ul class="details">
-            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2088310" target="_blank">Orange Factor Graph 📈</a></li>
-            <li><b>7d window:</b> <b>2</b> failures</li>
+            <li><a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2100529" target="_blank">Orange Factor Graph 📈</a></li>
+            <li><b>7d window:</b> <b>105</b> failures</li>
             
               <li>Platforms (7d):
-                <ul class="subdetails"><li>windows11: 2</li></ul>
+                <ul class="subdetails"><li>linux2404: 32</li><li>macosx1500: 40</li><li>windows11: 33</li></ul>
               </li>
             
             
               <li>Repository Breakdown (7d):
-                <ul class="subdetails"><li>mozilla-central: 1</li><li>try: 1</li></ul>
+                <ul class="subdetails"><li>mozilla-central: 105</li></ul>
+              </li>
+            
+            <li><b>2d window:</b> <b>45</b> failures</li>
+            
+              <li>Platforms (2d):
+                <ul class="subdetails"><li>linux2404: 12</li><li>macosx1500: 20</li><li>windows11: 13</li></ul>
               </li>
             
             
+              <li>Repository Breakdown (2d):
+                <ul class="subdetails"><li>mozilla-central: 45</li></ul>
+              </li>
             
-            
-            <li>Opened: 49 days ago</li>
-            
-            
+            <li>Opened: 21 days ago</li>
+            <li><b>Assigned To</b>: aglavic@mozilla.com</li>
+            <li><b>NEEDINFO</b>: gmierzwinski@mozilla.com</li>
           </ul>
         </li>
         
@@ -201,28 +171,28 @@ table.rates tr:hover { background: #fafafa; }
   <div class="harness">
     <div class="harness-header">
       Raptor
-      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 113 failures in shown suites (7d), 28 (2d)</span>
+      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 116 failures in shown suites (7d), 46 (2d)</span>
     </div>
     
     <div class="suite">
       <div class="suite-header">
-        <span class="rank">#1</span>browsertime-custom-firefox-process-switch<span class="badge">99 (7d)</span><span class="badge2d">27 (2d)</span><span class="badge-rate" title="99 job runs in the 7d window">0.0% pass</span>
+        <span class="rank">#1</span>browsertime-custom-firefox-process-switch<span class="badge">105 (7d)</span><span class="badge2d">45 (2d)</span><span class="badge-rate" title="130 job runs in the 7d window">0.0% pass</span>
       </div>
       <ul class="details">
         
         <li>Platforms:
-          <ul class="subdetails"><li>linux2404: 33</li><li>macosx1500: 33</li><li>windows11: 33</li></ul>
+          <ul class="subdetails"><li>macosx1500: 40</li><li>windows11: 33</li><li>linux2404: 32</li></ul>
         </li>
         
         
         <li>Repositories:
-          <ul class="subdetails"><li>mozilla-central: 99</li></ul>
+          <ul class="subdetails"><li>mozilla-central: 105</li></ul>
         </li>
         
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2100529" target="_blank">Bug 2100529</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2100529" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent results.MissingResultsError: Browsertime skipped 25/25 cycles missing a measurement; at most 1 may be skipped, and not all of them <b>(99)</b> <span style="color:#888;font-size:.85em">[Performance]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2100529" target="_blank">Bug 2100529</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2100529" target="_blank" title="Orange Factor graph">📈</a> &mdash; Perma Btime results.MissingResultsError: Browsertime skipped 25/25 cycles missing a measurement; at most 1 may be skipped, and not all of them <b>(105)</b> <span style="color:#888;font-size:.85em">[Performance]</span></li>
           </ul>
         </li>
         
@@ -231,23 +201,23 @@ table.rates tr:hover { background: #fafafa; }
     
     <div class="suite">
       <div class="suite-header">
-        <span class="rank">#2</span>browsertime-tp6m-fenix-bing-search-restaurants<span class="badge">8 (7d)</span><span class="badge-rate" title="114 job runs in the 7d window">84.2% pass</span>
+        <span class="rank">#2</span>browsertime-tp6m-fenix-bing-search-restaurants<span class="badge">7 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-rate" title="111 job runs in the 7d window">84.7% pass</span>
       </div>
       <ul class="details">
         
         <li>Platforms:
-          <ul class="subdetails"><li>android-hw-a55: 8</li></ul>
+          <ul class="subdetails"><li>android-hw-a55: 7</li></ul>
         </li>
         
         
         <li>Repositories:
-          <ul class="subdetails"><li>autoland: 8</li></ul>
+          <ul class="subdetails"><li>autoland: 7</li></ul>
         </li>
         
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2100304" target="_blank">Bug 2100304</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2100304" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent results.MissingResultsError: Browsertime skipped 2/15 cycles missing a measurement; at most 1 may be skipped, and not all of them <b>(7)</b> <span style="color:#888;font-size:.85em">[Performance]</span></li><li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1795826" target="_blank">Bug 1795826</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=1795826" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent raptor-browsertime Error: Browsertime failed to run <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2100304" target="_blank">Bug 2100304</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2100304" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent results.MissingResultsError: Browsertime skipped 2/15 cycles missing a measurement; at most 1 may be skipped, and not all of them <b>(6)</b> <span style="color:#888;font-size:.85em">[Performance]</span></li><li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1795826" target="_blank">Bug 1795826</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=1795826" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent raptor-browsertime Error: Browsertime failed to run <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
           </ul>
         </li>
         
@@ -256,32 +226,7 @@ table.rates tr:hover { background: #fafafa; }
     
     <div class="suite">
       <div class="suite-header">
-        <span class="rank">#3</span>browsertime-tp6-firefox-google-search<span class="badge">2 (7d)</span><span class="badge-rate" title="308 job runs in the 7d window">98.4% pass</span>
-      </div>
-      <ul class="details">
-        
-        <li>Platforms:
-          <ul class="subdetails"><li>windows11: 2</li></ul>
-        </li>
-        
-        
-        <li>Repositories:
-          <ul class="subdetails"><li>autoland: 2</li></ul>
-        </li>
-        
-        
-        <li>Contributing bugs:
-          <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1942042" target="_blank">Bug 1942042</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=1942042" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent Exception: Browsertime process timed out after waiting 120 seconds for output <b>(2)</b> <span style="color:#888;font-size:.85em">[Performance]</span></li>
-          </ul>
-        </li>
-        
-      </ul>
-    </div>
-    
-    <div class="suite">
-      <div class="suite-header">
-        <span class="rank">#4</span>browsertime-benchmark-firefox-unity-webgl<span class="badge">1 (7d)</span><span class="badge-rate" title="67 job runs in the 7d window">98.5% pass</span>
+        <span class="rank">#3</span>browsertime-benchmark-firefox-unity-webgl<span class="badge">1 (7d)</span><span class="badge-rate" title="63 job runs in the 7d window">100.0% pass</span>
       </div>
       <ul class="details">
         
@@ -297,7 +242,7 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1982017" target="_blank">Bug 1982017</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=1982017" target="_blank" title="Orange Factor graph">📈</a> &mdash; High frequency release raptor-browsertime Error: Browsertime failed to run | raptor-browsertime Critical: No data to collect <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1982017" target="_blank">Bug 1982017</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=1982017" target="_blank" title="Orange Factor graph">📈</a> &mdash; High frequency release raptor-browsertime Error: Browsertime failed to run | raptor-browsertime Critical: No data to collect <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
           </ul>
         </li>
         
@@ -306,7 +251,7 @@ table.rates tr:hover { background: #fafafa; }
     
     <div class="suite">
       <div class="suite-header">
-        <span class="rank">#5</span>browsertime-tp6m-fenix-cnn-ampstories<span class="badge">1 (7d)</span><span class="badge-rate" title="62 job runs in the 7d window">98.4% pass</span>
+        <span class="rank">#4</span>browsertime-tp6m-fenix-cnn-ampstories<span class="badge">1 (7d)</span><span class="badge-rate" title="57 job runs in the 7d window">98.2% pass</span>
       </div>
       <ul class="details">
         
@@ -322,16 +267,16 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1795826" target="_blank">Bug 1795826</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=1795826" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent raptor-browsertime Error: Browsertime failed to run <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1795826" target="_blank">Bug 1795826</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=1795826" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent raptor-browsertime Error: Browsertime failed to run <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
           </ul>
         </li>
         
       </ul>
     </div>
     
-    <div class="suite spike">
+    <div class="suite">
       <div class="suite-header">
-        <span class="rank">#6</span>browsertime-tp6m-fenix-google-search-restaurants<span class="badge">1 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span><span class="badge-rate" title="63 job runs in the 7d window">96.8% pass</span>
+        <span class="rank">#5</span>browsertime-tp6m-fenix-google-search-restaurants<span class="badge">1 (7d)</span><span class="badge-rate" title="58 job runs in the 7d window">96.6% pass</span>
       </div>
       <ul class="details">
         
@@ -347,7 +292,7 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1795826" target="_blank">Bug 1795826</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=1795826" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent raptor-browsertime Error: Browsertime failed to run <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1795826" target="_blank">Bug 1795826</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=1795826" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent raptor-browsertime Error: Browsertime failed to run <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
           </ul>
         </li>
         
@@ -356,7 +301,7 @@ table.rates tr:hover { background: #fafafa; }
     
     <div class="suite">
       <div class="suite-header">
-        <span class="rank">#7</span>browsertime-video-playback-latency-mobile-fenix-vpl-vp9<span class="badge">1 (7d)</span><span class="badge-rate" title="94 job runs in the 7d window">98.9% pass</span>
+        <span class="rank">#6</span>browsertime-video-playback-latency-mobile-fenix-vpl-vp9<span class="badge">1 (7d)</span><span class="badge-rate" title="88 job runs in the 7d window">98.9% pass</span>
       </div>
       <ul class="details">
         
@@ -372,7 +317,7 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1982017" target="_blank">Bug 1982017</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=1982017" target="_blank" title="Orange Factor graph">📈</a> &mdash; High frequency release raptor-browsertime Error: Browsertime failed to run | raptor-browsertime Critical: No data to collect <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1982017" target="_blank">Bug 1982017</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=1982017" target="_blank" title="Orange Factor graph">📈</a> &mdash; High frequency release raptor-browsertime Error: Browsertime failed to run | raptor-browsertime Critical: No data to collect <b>(1)</b> <span style="color:#888;font-size:.85em">[Raptor]</span></li>
           </ul>
         </li>
         
@@ -384,12 +329,37 @@ table.rates tr:hover { background: #fafafa; }
   <div class="harness">
     <div class="harness-header">
       mozperftest
-      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 7 failures in shown suites (7d), 1 (2d)</span>
+      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 9 failures in shown suites (7d), 2 (2d)</span>
     </div>
     
-    <div class="suite spike">
+    <div class="suite">
       <div class="suite-header">
-        <span class="rank">#1</span>perftest-android-hw-a55-aarch64-shippable-startup-fenix-cold-view-nav-start<span class="badge">2 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span><span class="badge-rate" title="255 job runs in the 7d window">99.2% pass</span>
+        <span class="rank">#1</span>perftest-android-hw-s24-aarch64-shippable-startup-fenix-newssite-applink-startup<span class="badge">3 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-rate" title="8 job runs in the 7d window">62.5% pass</span>
+      </div>
+      <ul class="details">
+        
+        <li>Platforms:
+          <ul class="subdetails"><li>android-hw-s24: 3</li></ul>
+        </li>
+        
+        
+        <li>Repositories:
+          <ul class="subdetails"><li>mozilla-central: 3</li></ul>
+        </li>
+        
+        
+        <li>Contributing bugs:
+          <ul class="buglist">
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2074915" target="_blank">Bug 2074915</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2074915" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent [tier 2] mozperftest.test.shellscript.ScriptFailedError: newssite-applink-startup failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run <b>(3)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
+          </ul>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="suite">
+      <div class="suite-header">
+        <span class="rank">#2</span>perftest-android-hw-a55-aarch64-shippable-startup-fenix-cold-view-nav-start<span class="badge">2 (7d)</span><span class="badge-rate" title="235 job runs in the 7d window">99.1% pass</span>
       </div>
       <ul class="details">
         
@@ -405,7 +375,7 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2071660" target="_blank">Bug 2071660</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2071660" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent [tier 2] mozperftest.test.shellscript.ScriptFailedError: applink-startup-navigation-start failed with return code 1: Exception: Failed multiple retries with: Expected to match 1 process start string but matched 0 <b>(2)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2071660" target="_blank">Bug 2071660</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2071660" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent [tier 2] mozperftest.test.shellscript.ScriptFailedError: applink-startup-navigation-start failed with return code 1: Exception: Failed multiple retries with: Expected to match 1 process start string but matched 0 <b>(2)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
           </ul>
         </li>
         
@@ -414,7 +384,7 @@ table.rates tr:hover { background: #fafafa; }
     
     <div class="suite">
       <div class="suite-header">
-        <span class="rank">#2</span>perftest-android-hw-p6-aarch64-shippable-startup-fenix-homeview-startup<span class="badge">2 (7d)</span><span class="badge-rate" title="14 job runs in the 7d window">64.3% pass</span>
+        <span class="rank">#3</span>perftest-android-hw-p6-aarch64-shippable-startup-fenix-homeview-startup<span class="badge">2 (7d)</span><span class="badge-rate" title="14 job runs in the 7d window">64.3% pass</span>
       </div>
       <ul class="details">
         
@@ -430,32 +400,32 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2106755" target="_blank">Bug 2106755</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2106755" target="_blank" title="Orange Factor graph">📈</a> &mdash; Perma [tier 2] Android shipp mozperftest.test.shellscript.ScriptFailedError: homeview-startup failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run <b>(2)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2106755" target="_blank">Bug 2106755</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2106755" target="_blank" title="Orange Factor graph">📈</a> &mdash; Perma [tier 2] Android shipp mozperftest.test.shellscript.ScriptFailedError: homeview-startup failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run <b>(2)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
           </ul>
         </li>
         
       </ul>
     </div>
     
-    <div class="suite">
+    <div class="suite spike">
       <div class="suite-header">
-        <span class="rank">#3</span>perftest-android-hw-s24-aarch64-shippable-startup-fenix-newssite-applink-startup<span class="badge">2 (7d)</span><span class="badge-rate" title="7 job runs in the 7d window">71.4% pass</span>
+        <span class="rank">#4</span>perftest-android-hw-a55-aarch64-shippable-startup-fenix-newssite-applink-startup<span class="badge">1 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span><span class="badge-rate" title="242 job runs in the 7d window">99.6% pass</span>
       </div>
       <ul class="details">
         
         <li>Platforms:
-          <ul class="subdetails"><li>android-hw-s24: 2</li></ul>
+          <ul class="subdetails"><li>android-hw-a55: 1</li></ul>
         </li>
         
         
         <li>Repositories:
-          <ul class="subdetails"><li>mozilla-central: 2</li></ul>
+          <ul class="subdetails"><li>autoland: 1</li></ul>
         </li>
         
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2074915" target="_blank">Bug 2074915</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2074915" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent [tier 2] mozperftest.test.shellscript.ScriptFailedError: newssite-applink-startup failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run <b>(2)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2074915" target="_blank">Bug 2074915</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2074915" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent [tier 2] mozperftest.test.shellscript.ScriptFailedError: newssite-applink-startup failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run <b>(1)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
           </ul>
         </li>
         
@@ -464,7 +434,7 @@ table.rates tr:hover { background: #fafafa; }
     
     <div class="suite">
       <div class="suite-header">
-        <span class="rank">#4</span>perftest-android-hw-s24-aarch64-shippable-startup-fenix-tab-restore-startup<span class="badge">1 (7d)</span><span class="badge-rate" title="8 job runs in the 7d window">87.5% pass</span>
+        <span class="rank">#5</span>perftest-android-hw-s24-aarch64-shippable-startup-fenix-tab-restore-startup<span class="badge">1 (7d)</span><span class="badge-rate" title="8 job runs in the 7d window">87.5% pass</span>
       </div>
       <ul class="details">
         
@@ -480,90 +450,7 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2075513" target="_blank">Bug 2075513</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2075513" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent [tier2] mozperftest.test.shellscript.ScriptFailedError: tab-restore-newssite failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run <b>(1)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
-          </ul>
-        </li>
-        
-      </ul>
-    </div>
-    
-  </div>
-  
-  <div class="harness">
-    <div class="harness-header">
-      Other
-      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 3 failures in shown suites (7d), 1 (2d)</span>
-    </div>
-    
-    <div class="suite">
-      <div class="suite-header">
-        <span class="rank">#1</span>web-platform-tests-crashtest<span class="badge">1 (7d)</span>
-      </div>
-      <ul class="details">
-        
-        <li>Platforms:
-          <ul class="subdetails"><li>windows11: 1</li></ul>
-        </li>
-        
-        
-        <li>Repositories:
-          <ul class="subdetails"><li>mozilla-central: 1</li></ul>
-        </li>
-        
-        
-        <li>Contributing bugs:
-          <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2088310" target="_blank">Bug 2088310</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2088310" target="_blank" title="Orange Factor graph">📈</a> &mdash; Perma custom car [taskcluster:error] Uploading error artifact public/build from file public/build with message &#34;Could not read directory &#39;/opt/worker/tasks/task <b>(1)</b> <span style="color:#888;font-size:.85em">[Performance]</span></li>
-          </ul>
-        </li>
-        
-      </ul>
-    </div>
-    
-    <div class="suite">
-      <div class="suite-header">
-        <span class="rank">#2</span>web-platform-tests-crashtest-swr<span class="badge">1 (7d)</span>
-      </div>
-      <ul class="details">
-        
-        <li>Platforms:
-          <ul class="subdetails"><li>windows11: 1</li></ul>
-        </li>
-        
-        
-        <li>Repositories:
-          <ul class="subdetails"><li>try: 1</li></ul>
-        </li>
-        
-        
-        <li>Contributing bugs:
-          <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2088310" target="_blank">Bug 2088310</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2088310" target="_blank" title="Orange Factor graph">📈</a> &mdash; Perma custom car [taskcluster:error] Uploading error artifact public/build from file public/build with message &#34;Could not read directory &#39;/opt/worker/tasks/task <b>(1)</b> <span style="color:#888;font-size:.85em">[Performance]</span></li>
-          </ul>
-        </li>
-        
-      </ul>
-    </div>
-    
-    <div class="suite spike">
-      <div class="suite-header">
-        <span class="rank">#3</span>web-platform-tests-reftest-3<span class="badge">1 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span>
-      </div>
-      <ul class="details">
-        
-        <li>Platforms:
-          <ul class="subdetails"><li>windows11: 1</li></ul>
-        </li>
-        
-        
-        <li>Repositories:
-          <ul class="subdetails"><li>mozilla-central: 1</li></ul>
-        </li>
-        
-        
-        <li>Contributing bugs:
-          <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2097957" target="_blank">Bug 2097957</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=2097957" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent None [@ ZwUserMsgWaitForMultipleObjectsEx] | single tracking bug <b>(1)</b> <span style="color:#888;font-size:.85em">[Talos]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2075513" target="_blank">Bug 2075513</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2075513" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent [tier2] mozperftest.test.shellscript.ScriptFailedError: tab-restore-newssite failed with return code 1: __main__.InvalidLastFrame: Difference in Images is too high, suspected faulty run <b>(1)</b> <span style="color:#888;font-size:.85em">[mozperftest]</span></li>
           </ul>
         </li>
         
@@ -575,12 +462,37 @@ table.rates tr:hover { background: #fafafa; }
   <div class="harness">
     <div class="harness-header">
       Talos
-      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 1 failures in shown suites (7d), 1 (2d)</span>
+      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 2 failures in shown suites (7d), 2 (2d)</span>
     </div>
     
     <div class="suite spike">
       <div class="suite-header">
-        <span class="rank">#1</span>talos-damp-other<span class="badge">1 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span><span class="badge-rate" title="595 job runs in the 7d window">97.6% pass</span>
+        <span class="rank">#1</span>talos-damp-inspector<span class="badge">1 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span><span class="badge-rate" title="277 job runs in the 7d window">98.9% pass</span>
+      </div>
+      <ul class="details">
+        
+        <li>Platforms:
+          <ul class="subdetails"><li>macosx1500: 1</li></ul>
+        </li>
+        
+        
+        <li>Repositories:
+          <ul class="subdetails"><li>autoland: 1</li></ul>
+        </li>
+        
+        
+        <li>Contributing bugs:
+          <ul class="buglist">
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1980168" target="_blank">Bug 1980168</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=1980168" target="_blank" title="Orange Factor graph">📈</a> &mdash; Frequent macOS damp-inspector Automation Error: mozharness timed out after 3600 seconds running [&#39;/opt/worker/tasks/task_175387614102462/build/venv/bin/python&#39;, &#39;/opt/worker/tasks/task_175387614102462/build/tests/talos/talos/run_tests.py&#39;, &#39;--executablePa <b>(1)</b> <span style="color:#888;font-size:.85em">[Talos]</span></li>
+          </ul>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="suite spike">
+      <div class="suite-header">
+        <span class="rank">#2</span>talos-damp-other<span class="badge">1 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span><span class="badge-rate" title="569 job runs in the 7d window">97.5% pass</span>
       </div>
       <ul class="details">
         
@@ -596,7 +508,40 @@ table.rates tr:hover { background: #fafafa; }
         
         <li>Contributing bugs:
           <ul class="buglist">
-            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1851716" target="_blank">Bug 1851716</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-15&amp;endday=2026-12-22&amp;tree=all&amp;bug=1851716" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent talos Automation Error: mozharness timed out after 3600 seconds running [&#39;C:\\Users\\task_1693949797\\build\\venv\\Scripts\\python&#39;, &#39;C:\\Users\\task_1693949797\\build\\tests\\talos\\talos\\run_tests.py&#39;, &#39;--executablePath&#39;, &#39;C:\\Users\\task_ <b>(1)</b> <span style="color:#888;font-size:.85em">[Talos]</span></li>
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=1851716" target="_blank">Bug 1851716</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=1851716" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent talos Automation Error: mozharness timed out after 3600 seconds running [&#39;C:\\Users\\task_1693949797\\build\\venv\\Scripts\\python&#39;, &#39;C:\\Users\\task_1693949797\\build\\tests\\talos\\talos\\run_tests.py&#39;, &#39;--executablePath&#39;, &#39;C:\\Users\\task_ <b>(1)</b> <span style="color:#888;font-size:.85em">[Talos]</span></li>
+          </ul>
+        </li>
+        
+      </ul>
+    </div>
+    
+  </div>
+  
+  <div class="harness">
+    <div class="harness-header">
+      Other
+      <span class="harness-totals" title="Summed over the suites shown here, not the whole harness">— 1 failures in shown suites (7d), 1 (2d)</span>
+    </div>
+    
+    <div class="suite spike">
+      <div class="suite-header">
+        <span class="rank">#1</span>web-platform-tests-reftest-3<span class="badge">1 (7d)</span><span class="badge2d">1 (2d)</span><span class="badge-spike">🔺 spiking</span>
+      </div>
+      <ul class="details">
+        
+        <li>Platforms:
+          <ul class="subdetails"><li>windows11: 1</li></ul>
+        </li>
+        
+        
+        <li>Repositories:
+          <ul class="subdetails"><li>mozilla-central: 1</li></ul>
+        </li>
+        
+        
+        <li>Contributing bugs:
+          <ul class="buglist">
+            <li><a href="https://bugzilla.mozilla.org/show_bug.cgi?id=2097957" target="_blank">Bug 2097957</a> <a href="https://treeherder.mozilla.org/intermittent-failures/bugdetails?startday=2026-12-16&amp;endday=2026-12-23&amp;tree=all&amp;bug=2097957" target="_blank" title="Orange Factor graph">📈</a> &mdash; Intermittent None [@ ZwUserMsgWaitForMultipleObjectsEx] | single tracking bug <b>(1)</b> <span style="color:#888;font-size:.85em">[Talos]</span></li>
           </ul>
         </li>
         
@@ -625,15 +570,7 @@ table.rates tr:hover { background: #fafafa; }
       <tr>
         <td class="pct-bad">0.0%</td>
         <td class="num">0</td>
-        <td class="num">33</td>
-        <td>1</td>
-        <td>test-linux2404-64-shippable/opt-browsertime-custom-firefox-process-switch</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-bad">0.0%</td>
-        <td class="num">0</td>
-        <td class="num">33</td>
+        <td class="num">57</td>
         <td>1</td>
         <td>test-macosx1500-aarch64-shippable/opt-browsertime-custom-firefox-process-switch</td>
       </tr>
@@ -641,167 +578,143 @@ table.rates tr:hover { background: #fafafa; }
       <tr>
         <td class="pct-bad">0.0%</td>
         <td class="num">0</td>
-        <td class="num">33</td>
+        <td class="num">41</td>
         <td>1</td>
         <td>test-windows11-64-24h2-shippable/opt-browsertime-custom-firefox-process-switch</td>
       </tr>
     
       <tr>
-        <td class="pct-bad">84.2%</td>
-        <td class="num">96</td>
-        <td class="num">114</td>
+        <td class="pct-bad">0.0%</td>
+        <td class="num">0</td>
+        <td class="num">32</td>
+        <td>1</td>
+        <td>test-linux2404-64-shippable/opt-browsertime-custom-firefox-process-switch</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-bad">84.7%</td>
+        <td class="num">94</td>
+        <td class="num">111</td>
         <td>1</td>
         <td>test-android-hw-a55-14-0-aarch64-shippable/opt-browsertime-tp6m-fenix-bing-search-restaurants</td>
       </tr>
     
       <tr>
-        <td class="pct-bad">89.5%</td>
-        <td class="num">307</td>
-        <td class="num">343</td>
-        <td>1</td>
-        <td>test-macosx1500-aarch64-shippable/opt-browsertime-benchmark-firefox-speedometer3-detect</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-bad">89.7%</td>
-        <td class="num">26</td>
-        <td class="num">29</td>
-        <td>1</td>
-        <td>test-android-hw-s24-14-0-aarch64-shippable/opt-browsertime-benchmark-speedometer3-mobile-fenix</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-warn">90.6%</td>
-        <td class="num">29</td>
-        <td class="num">32</td>
+        <td class="pct-warn">90.3%</td>
+        <td class="num">28</td>
+        <td class="num">31</td>
         <td>3</td>
         <td>test-android-hw-a55-14-0-aarch64-shippable/opt-browsertime-hev3-connection-m-fenix-he3off-doh</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">90.6%</td>
-        <td class="num">29</td>
-        <td class="num">32</td>
+        <td class="pct-warn">90.9%</td>
+        <td class="num">30</td>
+        <td class="num">33</td>
         <td>1</td>
-        <td>test-android-hw-s24-14-0-aarch64-nightlyasrelease/opt-browsertime-benchmark-speedometer3-mobile-fenix</td>
+        <td>test-android-hw-s24-14-0-aarch64-shippable/opt-browsertime-benchmark-speedometer3-mobile-fenix</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">92.8%</td>
-        <td class="num">270</td>
-        <td class="num">291</td>
+        <td class="pct-warn">91.2%</td>
+        <td class="num">383</td>
+        <td class="num">420</td>
+        <td>1</td>
+        <td>test-macosx1500-aarch64-shippable/opt-browsertime-benchmark-firefox-speedometer3-detect</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-warn">92.6%</td>
+        <td class="num">264</td>
+        <td class="num">285</td>
         <td>1</td>
         <td>test-macosx1500-aarch64-shippable/opt-browsertime-tp6-essential-firefox-amazon</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">93.0%</td>
-        <td class="num">106</td>
-        <td class="num">114</td>
+        <td class="pct-warn">93.5%</td>
+        <td class="num">101</td>
+        <td class="num">108</td>
         <td>1</td>
         <td>test-macosx1500-aarch64-shippable/opt-talos-damp-webconsole</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">94.3%</td>
-        <td class="num">33</td>
-        <td class="num">35</td>
+        <td class="pct-warn">93.5%</td>
+        <td class="num">29</td>
+        <td class="num">31</td>
+        <td>3</td>
+        <td>test-android-hw-a55-14-0-aarch64-shippable/opt-browsertime-hev3-connection-m-fenix-he3on-doh</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-warn">94.1%</td>
+        <td class="num">32</td>
+        <td class="num">34</td>
         <td>2</td>
         <td>perftest-android-hw-a55-background-resource-chrome</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">94.4%</td>
-        <td class="num">85</td>
-        <td class="num">90</td>
+        <td class="pct-warn">94.1%</td>
+        <td class="num">32</td>
+        <td class="num">34</td>
         <td>1</td>
-        <td>test-windows11-64-24h2-shippable/opt-browsertime-tp6-firefox-google-search</td>
+        <td>test-android-hw-s24-14-0-aarch64-nightlyasrelease/opt-browsertime-benchmark-speedometer3-mobile-fenix</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">95.5%</td>
-        <td class="num">256</td>
-        <td class="num">268</td>
+        <td class="pct-warn">95.4%</td>
+        <td class="num">247</td>
+        <td class="num">259</td>
         <td>1</td>
         <td>test-macosx1500-aarch64-shippable/opt-talos-damp-other</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">96.8%</td>
-        <td class="num">61</td>
-        <td class="num">63</td>
+        <td class="pct-warn">96.6%</td>
+        <td class="num">56</td>
+        <td class="num">58</td>
+        <td>1</td>
+        <td>test-android-hw-a55-14-0-aarch64-shippable/opt-browsertime-tp6m-fenix-google-search-restaurants</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-warn">96.7%</td>
+        <td class="num">58</td>
+        <td class="num">60</td>
         <td>2</td>
         <td>perftest-android-emulator-shippable-first-frame-startup</td>
       </tr>
     
       <tr>
         <td class="pct-warn">96.8%</td>
-        <td class="num">61</td>
-        <td class="num">63</td>
+        <td class="num">92</td>
+        <td class="num">95</td>
         <td>1</td>
-        <td>test-android-hw-a55-14-0-aarch64-shippable/opt-browsertime-tp6m-fenix-google-search-restaurants</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-warn">96.9%</td>
-        <td class="num">31</td>
-        <td class="num">32</td>
-        <td>3</td>
-        <td>test-android-hw-a55-14-0-aarch64-shippable/opt-browsertime-hev3-connection-m-fenix-he3on-doh</td>
+        <td>test-macosx1500-aarch64-shippable/opt-talos-damp-inspector</td>
       </tr>
     
       <tr>
         <td class="pct-warn">97.0%</td>
         <td class="num">32</td>
         <td class="num">33</td>
-        <td>1</td>
-        <td>test-linux2404-64-shippable/opt-browsertime-benchmark-firefox-unity-webgl</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-warn">97.0%</td>
-        <td class="num">32</td>
-        <td class="num">33</td>
-        <td>1</td>
-        <td>test-macosx1500-aarch64-shippable/opt-browsertime-power-firefox-youtube-playback-v9-1080p60</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-warn">97.0%</td>
-        <td class="num">32</td>
-        <td class="num">33</td>
-        <td>3</td>
-        <td>test-windows11-64-24h2-shippable/opt-browsertime-trr-performance-firefox-trr-next</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-warn">97.0%</td>
-        <td class="num">98</td>
-        <td class="num">101</td>
-        <td>2</td>
-        <td>test-macosx1500-aarch64-vms-shippable/opt-awsy-tp6</td>
-      </tr>
-    
-      <tr>
-        <td class="pct-warn">97.1%</td>
-        <td class="num">33</td>
-        <td class="num">34</td>
         <td>2</td>
         <td>perftest-android-hw-a55-foreground-resource-chrome</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">97.1%</td>
+        <td class="pct-warn">97.0%</td>
+        <td class="num">32</td>
         <td class="num">33</td>
-        <td class="num">34</td>
         <td>1</td>
         <td>test-macosx1500-aarch64-shippable/opt-browsertime-benchmark-wasm-firefox-wasm-godot</td>
       </tr>
     
       <tr>
-        <td class="pct-warn">97.1%</td>
+        <td class="pct-warn">97.0%</td>
+        <td class="num">32</td>
         <td class="num">33</td>
-        <td class="num">34</td>
         <td>3</td>
         <td>test-windows11-64-24h2-shippable/opt-browsertime-hev3-connection-chrome-baseline</td>
       </tr>
@@ -815,11 +728,43 @@ table.rates tr:hover { background: #fafafa; }
       </tr>
     
       <tr>
-        <td class="pct-warn">97.4%</td>
-        <td class="num">75</td>
-        <td class="num">77</td>
+        <td class="pct-warn">97.2%</td>
+        <td class="num">69</td>
+        <td class="num">71</td>
         <td>1</td>
         <td>test-macosx1500-aarch64-shippable/opt-browsertime-tp6-firefox-microsoft</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-warn">97.2%</td>
+        <td class="num">69</td>
+        <td class="num">71</td>
+        <td>1</td>
+        <td>test-macosx1500-aarch64-shippable/opt-browsertime-tp6-firefox-reddit</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-warn">97.7%</td>
+        <td class="num">85</td>
+        <td class="num">87</td>
+        <td>1</td>
+        <td>test-macosx1500-aarch64-shippable/opt-browsertime-tp6-firefox-imdb</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-warn">97.8%</td>
+        <td class="num">89</td>
+        <td class="num">91</td>
+        <td>1</td>
+        <td>test-windows11-64-25h2-shippable/opt-awsy-tp6</td>
+      </tr>
+    
+      <tr>
+        <td class="pct-warn">97.8%</td>
+        <td class="num">91</td>
+        <td class="num">93</td>
+        <td>2</td>
+        <td>test-macosx1500-aarch64-vms-shippable/opt-awsy-tp6</td>
       </tr>
     
     </tbody>
